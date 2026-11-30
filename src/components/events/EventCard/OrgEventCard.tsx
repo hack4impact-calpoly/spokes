@@ -32,6 +32,7 @@ export const OrgEventCard = forwardRef<HTMLDivElement, OrgEventCardProps>(
       month: "short",
       day: "numeric",
       year: "numeric",
+      timeZone: "UTC",
     });
     const eventRegion =
       event.eventLocationGeneral === "Other" ? event.eventLocationGeneralOther : event.eventLocationGeneral;

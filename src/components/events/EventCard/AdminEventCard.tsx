@@ -92,6 +92,7 @@ export default function AdminEventCard({ event, onUpdateEvent, innerRef }: Admin
     month: "short",
     day: "numeric",
     year: "numeric",
+    timeZone: "UTC",
   });
   const eventInfoLink = getEventInfoLink(event);
   const eventLocationLink = getEventLocationLink(event);

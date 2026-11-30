@@ -29,7 +29,7 @@ export const POST = withApiAuth(
           eventName: eventData.eventName,
           description: eventData.description,
           organization: eventData.organization,
-          date: new Date(eventData.date).toLocaleDateString(),
+          date: new Date(eventData.date).toLocaleDateString("en-US", { timeZone: "UTC" }),
           time: eventData.time || "TBD",
           location: eventData.location || "TBD",
           contactName: eventData.contactName,
